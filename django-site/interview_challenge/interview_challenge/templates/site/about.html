@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" type="image/svg+xml" href="{% static 'favicon.svg' %}">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1 class="nav-brand-title">Dale's Interview Challenge</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="{% url 'site:home' %}" class="nav-link">Home</a></li>
+                    <li><a href="{% url 'site:about' %}" class="nav-link">About</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="about-section">
+                <h1>About This Project</h1>
+                <div class="about-content">
+                    <h2>Project Overview</h2>
+                    <p>This is the Interview Challenge application - a demonstration of modern web application deployment using industry-standard tools and practices.</p>
+                    
+                    <h2>Technology Stack</h2>
+                    <ul class="tech-list">
+                        <li><strong>Backend:</strong> Django 5.2 (Python web framework)</li>
+                        <li><strong>Container Platform:</strong> Amazon EKS (Elastic Kubernetes Service)</li>
+                        <li><strong>Infrastructure:</strong> Terraform for Infrastructure as Code</li>
+                        <li><strong>Cloud Provider:</strong> AWS (Amazon Web Services)</li>
+                    </ul>
+
+                    <h2>Features</h2>
+                    <ul class="feature-list">
+                        <li>Responsive web design</li>
+                        <li>Modern UI/UX</li>
+                        <li>Scalable architecture</li>
+                        <li>Production-ready deployment pipeline</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="about-section">
+                <h1>About Me</h1>
+                <div class="about-content">
+                    <h2>Made by Dale</h2>
+                    <picture>
+                        <img width="200px" height="200px" src="{% static 'assets/dale.png' %}" alt="Dale">
+                    </picture>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; Dale's Interview Challenge.</p>
+        </div>
+    </footer>
+</body>
+</html>

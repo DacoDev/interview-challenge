@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }} - Home</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1 class="nav-brand-title">Dale's Interview Challenge</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="{% url 'site:home' %}" class="nav-link">Home</a></li>
+                    <li><a href="{% url 'site:about' %}" class="nav-link">About</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="hero">
+                <h1>{{ message }}</h1>
+                <p class="lead">A modern Django application deployed on AWS EKS with Terraform</p>
+                <div class="features">
+                    <div class="feature-card">
+                        <h3>🚀 Django 5.2</h3>
+                        <p>Built with the latest Django framework for robust web development</p>
+                        <a href="https://www.djangoproject.com/" class="feature-link">Learn More</a>
+                    </div>
+                    <div class="feature-card">
+                        <h3>☸️ Kubernetes</h3>
+                        <p>Deployed on AWS EKS for scalable container orchestration</p>
+                        <a href="https://aws.amazon.com/eks/" class="feature-link">Learn More</a>
+                    </div>
+                    <div class="feature-card">
+                        <h3>🏗️ Terraform</h3>
+                        <p>Infrastructure as Code for repeatable and reliable deployments</p>
+                        <a href="https://www.terraform.io/" class="feature-link">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; Dale's Interview Challenge.</p>
+        </div>
+    </footer>
+</body>
+</html>

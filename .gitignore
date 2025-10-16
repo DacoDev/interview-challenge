@@ -1,0 +1,24 @@
+# Local .terraform directories
+terraform/.terraform
+terraform/.terraform.lock.hcl
+terraform/.terraform.tfstate
+terraform/.terraform.tfstate.lock.info
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+
+# Ignore override files as they are usually used to override resources locally and so
+# are not checked in
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+.terraformrc
+terraform.rc
+
+**/venv/
+**/env/
+**/ENV/
+**/env.bak/
+**/venv.bak/
+**/venv/
